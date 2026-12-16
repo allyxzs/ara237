@@ -1,0 +1,13 @@
+{
+  "titulo": "Mais ônibus no bairro Jardim Aurora",
+  "destinatario": "Secretaria de Transportes",
+  "texto": "Nós, moradores do Jardim Aurora, pedimos à Secretaria de Transportes o reforço da linha 214 nos horários de pico. Cerca de 2000 moradores dependem do ônibus e hoje esperam mais de 40 minutos. Solicitamos resposta em 30 dias e a ampliação neste semestre, com os horários publicados no ponto final. Contato: comissao@exemplo.org.",
+  "meta": 500,
+  "prazo": "2027-01-15",
+  "hoje": "2026-12-16",
+  "assinaturas": [
+    {"nome": "Ana Fictícia", "cidade": "Jardim Aurora", "data": "2026-12-10"},
+    {"nome": "Beto Fictício", "cidade": "Jardim Aurora", "data": "2026-12-11"},
+    {"nome": "Ana Fictícia", "cidade": "Jardim Aurora", "data": "2026-12-12"}
+  ]
+}
